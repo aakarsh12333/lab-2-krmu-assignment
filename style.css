@@ -1,0 +1,145 @@
+/* body background colour */
+
+body {
+    background-color: bisque;
+}
+
+/* header heading styling */
+
+header h1 {
+    color: rgb(68, 194, 194);
+    background-color: rgb(37, 20, 220);
+    padding: 20px;
+    margin: 15px;
+    text-align: center;
+    border: 2px solid black;
+
+}
+
+/* header nav tag styling */
+
+header nav {
+    background-color: rgb(217, 255, 0);
+    padding: 10px;
+    margin: 15px;
+    text-shadow: 2px 1px black;
+    border: 2px solid black;
+}
+
+/* without hover effect */
+
+header a {
+    text-decoration: none;
+    padding: 10px;
+    margin: 10px;
+    box-sizing: border-box;
+
+}
+
+/* anchor tag hover effect */
+
+header a:hover {
+    color: rgb(244, 7, 106);
+    background-color: rgb(93, 236, 189);
+    border: 2px solid black;
+    height: 2px;
+    width: 1px;
+
+}
+
+/* header list styling */
+
+header ul {
+    /* list-style-type: none; */
+    color: rgb(208, 121, 8);
+    list-style: decimal;
+
+
+}
+
+/* about section heading styling */
+
+#about h2 {
+    color: rgb(225, 0, 176);
+    background-color: rgb(0, 255, 213);
+    padding: 20px;
+    margin: 15px;
+    text-align: center;
+    border: 2px solid black;
+}
+
+/* about section paragraph styling */
+
+#about p {
+    color: rgb(0, 250, 154);
+    background-color: rgb(90, 9, 183);
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid black;
+}
+
+/* project heading styling */
+#project h2 {
+    color: rgb(141, 58, 241);
+    background-color: rgb(0, 255, 255);
+    padding: 20px;
+    margin: 15px;
+    text-align: center;
+    border: 2px solid black;
+}
+
+/* project list styling */
+
+#project ul {
+    color: rgb(229, 149, 51);
+    background-color: rgb(0, 255, 234);
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid black;
+}
+
+/* skills headings */
+
+#skills h2 {
+    color: rgb(255, 3, 238);
+    background-color: rgb(138, 43, 226);
+    padding: 20px;
+    margin: 15px;
+    text-align: center;
+    text-decoration: dotted;
+    border: 2px solid black;
+
+}
+/* skills table section */
+#skills table {
+    border: 2px sandybrown dotted;
+    text-align: center;
+    padding: 20px;
+    margin: 15px;
+}
+/* contact headings */
+#contact h2 {
+    background-color: aqua;
+    border: 2px solid black;
+}
+/* contact button style */
+
+#contact button {
+    background-color: rgb(0, 255, 213);
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+
+}
+/* contact hover syle (button) */
+
+
+#contact button:hover {
+    background-color: azure;
+    color: black;
+    border-radius: 50px;
+    border: 40px;
+    padding: 20px;
+    margin: 15px;
+}
